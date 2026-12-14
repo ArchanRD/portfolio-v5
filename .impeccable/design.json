@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T07:52:26.698Z",
+  "title": "Design System: archan.dev",
+  "extensions": {
+    "colorMeta": {
+      "accent-ink": {
+        "displayName": "Accent ink",
+        "role": "primary"
+      },
+      "canvas": {
+        "displayName": "Canvas",
+        "role": "neutral"
+      },
+      "ink": {
+        "displayName": "Ink",
+        "role": "neutral"
+      },
+      "muted-ink": {
+        "displayName": "Muted ink",
+        "role": "neutral"
+      },
+      "hairline": {
+        "displayName": "Hairline",
+        "role": "neutral"
+      },
+      "surface": {
+        "displayName": "Stack surface",
+        "role": "neutral"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name in the introduction."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions and core prose."
+      },
+      "label": {
+        "displayName": "Mono Label",
+        "purpose": "Dates and footer time."
+      }
+    },
+    "breakpoints": [
+      {
+        "name": "intro-stack",
+        "value": "55rem",
+        "note": "Maximum width. Stack the intro and change the name sizing."
+      },
+      {
+        "name": "header-and-entry-stack",
+        "value": "35rem",
+        "note": "Maximum width. Give the wordmark a full row and stack dated entries."
+      }
+    ]
+  },
+  "components": [],
+  "narrative": {
+    "northStar": "A compact engineering profile with readable experience and a responsive stack."
+  }
+}

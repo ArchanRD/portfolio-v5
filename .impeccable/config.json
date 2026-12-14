@@ -1,0 +1,18 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/inspiration/board/index.html"
+        ],
+        "createdAt": "2026-11-17T17:35:12.648Z",
+        "reason": "Claude: the inspiration board is a separate review artifact with its own type, not part of the archan.dev site"
+      }
+    ]
+  },
+  "buildPath": "comp"
+}
