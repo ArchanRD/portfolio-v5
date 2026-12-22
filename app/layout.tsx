@@ -19,6 +19,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" suppressHydrationWarning className={`${sans.variable} ${mono.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: initializeTheme }} />
+        <script async src="https://c.thumpboard.com/p.js" data-key="pk_a6be18721e2dd73d4484a16be1" />
       </head>
       <body>{children}</body>
     </html>
